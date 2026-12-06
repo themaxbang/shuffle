@@ -1,7 +1,7 @@
 # Shuffle
 **Shuffle** is a case for the XIAO/SuperMini nRF52840 controller, designed to be used as a ZMK dongle.
 
-[![Shuffle](https://github.com/themaxbang/shuffle/blob/main/img/shuffle_01.jpg)](https://github.com/themaxbang/shuffle/blob/main/img/shuffle_01.jpg)
+[![Shuffle](https://github.com/themaxbang/shuffle/blob/main/img/shuffle_01.jpeg)](https://github.com/themaxbang/shuffle/blob/main/img/shuffle_01.jpg)
 
 ## Features
 - 3D printed case (FDM)
