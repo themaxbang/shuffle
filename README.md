@@ -1,7 +1,7 @@
 # Shuffle
-**Shuffle** is a case for the SuperMini nRF52840 controller, designed to be used as a ZMK dongle.
+**Shuffle** is a case for the XIAO/SuperMini nRF52840 controller, designed to be used as a ZMK dongle.
 
-[![Shuffle](https://github.com/themaxbang/shuffle/blob/main/img/shuffle_001.jpg)](https://github.com/themaxbang/shuffle/blob/main/img/shuffle_001.jpg)
+[![Shuffle](https://github.com/themaxbang/shuffle/blob/main/img/shuffle_01.jpg)](https://github.com/themaxbang/shuffle/blob/main/img/shuffle_01.jpg)
 
 ## Features
 - 3D printed case (FDM)
@@ -10,6 +10,19 @@
 - Magnets
 
 ## Bill of Materials
+#### XIAO
+Name|Qty|AliExpess
+ ------- | ------- | ------- 
+Microcontroller: XIAO nRF52840 | 1 | [AliExpress]()
+Reset Button TC-1109-C-A (4.5x4.5x**5.5**mm) 4pin DIP  | 1 | [AliExpress](https://aliexpress.com/item/1005001629344310.html?sku_id=12000016890022339)
+М2 (OD 3.2mm) Brass Thread Heat Insert (length 3mm) | 2 | [AliExpress](https://aliexpress.com/item/1005006161392792.html?sku_id=12000036051013760)
+PTFE wire 30awg | 1 | [AliExpress]()
+M2 Stainless Steel Torx Head Flat Countersunk Screw (length 5mm) | 2 | [AliExpress](https://aliexpress.com/item/1005007404555871.html?sku_id=12000040603875538)
+Neodymium Magnet N42 6x1.5mm (optional) | 6 | 
+PMMA Side Glow Optical Fiber Cable D1.5 (optional) | 1 | [AliExpress](https://aliexpress.com/item/1005004792110327.html?sku_id=12000030502658659)
+
+
+#### SuperMini
 Name|Qty|AliExpess
  ------- | ------- | ------- 
 Microcontroller: SuperMini/ProMicro nRF52840 | 1 | [AliExpress]()
@@ -17,5 +30,4 @@ Reset Button TC-1109-C-A (4.5x4.5x**5.5**mm) 4pin DIP  | 1 | [AliExpress](https:
 М2 (OD 3.2mm) Brass Thread Heat Insert (length 3mm) | 2 | [AliExpress](https://aliexpress.com/item/1005006161392792.html?sku_id=12000036051013760)
 PTFE wire 30awg | 1 | [AliExpress]()
 M2 Stainless Steel Torx Head Flat Countersunk Screw (length 5mm) | 2 | [AliExpress](https://aliexpress.com/item/1005007404555871.html?sku_id=12000040603875538)
-
-Work in progress
+Neodymium Magnet N42 6x1.5mm (optional) | 6 | 
